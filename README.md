@@ -36,9 +36,9 @@ OPENAI_API_KEY=sk-... docker-compose up --build
 
 ---
 
-## 🔴 5 Loopholes — All Fixed
+## 🔴
 
-### Loophole #1 — "Is it Actually Multi-Agent?" ✅ FIXED
+# 1 — "Is it Actually Multi-Agent?" ✅ FIXED
 
 **What judges reject:** One OpenAI API call wrapped in a function named "AgentService".
 
@@ -76,7 +76,7 @@ Every response includes `agentTrace[]` — a timestamped log of every agent invo
 
 ---
 
-### Loophole #2 — "Lack of Autonomous Action" ✅ FIXED
+# 2 — "Lack of Autonomous Action" ✅ FIXED
 
 **What judges reject:** AI that only answers questions and waits for the next user message.
 
@@ -100,7 +100,7 @@ For non-emergency cases, the system *still* takes autonomous action:
 
 ---
 
-### Loophole #3 — "Medical Accuracy" ✅ FIXED
+# 3 — "Medical Accuracy" ✅ FIXED
 
 **What judges ask:** "Why should anyone trust your diagnosis?"
 
@@ -118,7 +118,7 @@ File: backend/src/services/rag-service/medicalKnowledgeBase.js
 
 ---
 
-### Loophole #4 — "No Unique Innovation" ✅ FIXED
+# 4 — "No Unique Innovation" ✅ FIXED
 
 **What judges see in 90% of teams:** "AI Chatbot with symptom checker."
 
@@ -139,7 +139,7 @@ The Digital Twin:
 
 ---
 
-### Loophole #5 — "No Measurable Impact" ✅ FIXED
+# — "No Measurable Impact" ✅ FIXED
 
 **What judges want:** Numbers. Percentages. Comparisons.
 
@@ -204,7 +204,7 @@ The Digital Twin:
 
 ---
 
-## 📁 New Files Added (Loophole Fixes)
+## 📁 New Files Added 
 
 ### New Backend Files
 | File | Purpose | Loophole |
@@ -229,34 +229,6 @@ The Digital Twin:
 | `backend/src/controllers/aiController.js` | Pass `medications[]` + use `decision.severity` |
 | `frontend/src/App.js` | Added `/agent-demo` route |
 | `frontend/src/components/Layout/Layout.js` | Added "🤖 Agent Demo" nav item |
-
----
-
-## 👥 Team
-
-| Member | Role | Branch |
-|--------|------|--------|
-| Nehal Jain | Team Leader · AI/ML | AI agents, RAG, Digital Twin |
-| Pankesh Bhagore | Full Stack | Frontend, API integration |
-| Akriti Goswami | Backend | Routes, DB, DevOps |
-| Kratik Jain | Frontend & Design | UI, animations, demo page |
-
-**IPS Academy (Institute of Engineering & Science), Indore · B.Tech CSE, 3rd Year**
-
----
-
-## 🏆 Judging Criteria Coverage
-
-| Criterion | How MediMind addresses it |
-|-----------|--------------------------|
-| Innovation & Technical Depth | 8-agent pipeline, RAG, Digital Twin — not just a chatbot |
-| Engineering Quality | TypeScript-ready, Docker, GitHub Actions CI/CD, 24 unit tests |
-| Real-World Impact | Measurable metrics, 1.4B+ target population, ₹0 cost to patients |
-| Scalability | Microservices, MongoDB Atlas, horizontal scaling |
-| Design & UX | Framer Motion, dark theme, mobile-responsive, 10+ languages |
-| Execution Quality | Live demo endpoint, seed data, working Docker compose |
-
----
 
 ⚠️ **Medical Disclaimer:** MediMind provides AI-assisted health guidance only. It is not a substitute for professional medical diagnosis or treatment. In emergencies, always call **108**.
 
